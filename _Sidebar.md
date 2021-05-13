@@ -1,5 +1,5 @@
 Loss Development
-  * Motivation
+  * Business Solution
     * Use Case
     * Presuppositions
     * Constraints
