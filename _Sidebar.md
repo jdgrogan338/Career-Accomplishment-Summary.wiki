@@ -1,5 +1,5 @@
 Loss Development
   * Motivation
-  * Presuppositions
-  * Constraints
+    * Presuppositions
+    * Constraints
   * Derivation
