@@ -1,5 +1,5 @@
 ### **Use Case**
-    git clone ...
+
 
 ### **Presuppositions**
 
